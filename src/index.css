@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #fdf8f0;
+  --parchment: #f5ede0;
+  --gold: #c8922a;
+  --gold-dark: #9e6f1a;
+  --red: #8b1a1a;
+  --red-light: #a52020;
+  --green: #2d5a27;
+  --dark: #1a1209;
+  --text: #3d2b0e;
+  --text-light: #6b5533;
+  --border: #d4b896;
+  --border-light: #e8d5bc;
+  --white: #ffffff;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.12);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.16);
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: var(--cream);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
